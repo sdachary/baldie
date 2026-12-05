@@ -100,10 +100,9 @@
       "category": "vm",
       "free_offer": "2 AMD (E2.1.Micro ×2) + Ampere A1 up to 2 OCPU/12GB total, 200GB block storage, forever",
       "usage_ceiling": "fixed resource caps",
-      "status": "flagged",
+      "status": "live",
       "added": "2026-09-25",
-      "last_verified": "2026-11-09",
-      "missing_streak": 2
+      "last_verified": "2026-12-05"
     },
     {
       "name": "Google Cloud free tier",
